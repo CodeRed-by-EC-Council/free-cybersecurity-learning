@@ -1,6 +1,6 @@
-# Free Cybersecurity Learning from CodeRed
+# Free Cybersecurity Learning: Free CTF Challenges, Hands-on Labs and Video Courses from CodeRed
 
-CodeRed by EC-Council gives every free account access to 15 CTF challenges, 15 hands-on labs and 25+ video courses. No card required. Create an account at [coderedpro.com](https://coderedpro.com/?utm_source=github&utm_medium=repo_readme&utm_campaign=github_free_list).
+CodeRed by EC-Council gives every free account access to 15 free CTF challenges, 15 free hands-on cybersecurity labs and 25+ free video courses. No card required. Create an account at [coderedpro.com](https://coderedpro.com/?utm_source=github&utm_medium=repo_readme&utm_campaign=github_free_list).
 
 The full catalog has 400+ CTF challenges, 600+ labs and 900+ micro-courses. This list covers the free part. Last checked: 27 Nov 2026.
 
@@ -27,7 +27,7 @@ More: [CodeRed learning roadmaps](https://github.com/ec-council-learning/cyber-s
 
 Each challenge is listed as about 1 hour on CodeRed.
 
-## Free hands-on labs (15)
+## Free hands-on cybersecurity labs (15)
 | Lab | Level | What you do |
 |---|---|---|
 | [Mastering Network Scanning and Vulnerability Assessment with Nmap](https://coderedpro.com/products/mastering-network-scanning-and-vulnerability-assessment-with-nmap-10d?utm_source=github&utm_medium=repo_readme&utm_campaign=github_free_list) | Beginner | Gain hands-on experience with Nmap to conduct effective network scanning, vulnerability detection, and advanced analysis. |
@@ -48,7 +48,7 @@ Each challenge is listed as about 1 hour on CodeRed.
 
 Each lab is listed as about 1 hour on CodeRed.
 
-## Free video courses (29)
+## Free cybersecurity video courses (29)
 
 | Course | What you learn |
 |---|---|
