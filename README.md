@@ -4,7 +4,7 @@ CodeRed by EC-Council gives every free account access to 15 free CTF challenges,
 
 The full catalog has 400+ CTF challenges, 600+ labs and 900+ micro-courses. This list covers the free part. Last checked: 27 Nov 2026.
 
-More: [CodeRed learning roadmaps](https://github.com/ec-council-learning/cyber-skills-roadmaps)
+More: [CodeRed learning roadmaps](https://github.com/CodeRed-by-EC-Council/cyber-skills-roadmaps)
 
 ## Free CTF challenges (15)
 | Challenge | Level | What you do |
